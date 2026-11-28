@@ -1,0 +1,12 @@
+﻿source,target,type,words,note,confirmed
+I.2.1,circles,pointer,ἀπὸ τοῦ ὑποκειμένου ὑποδείγματος τῶν κύκλων,table or diagram of circles; not in the Stereometrica,
+I.12.1,circles,pointer,ὥσπερ (καὶ) ἐπὶ τῶν κύκλων,delegated step: the base area (38½) is taken from the circles; both versions,
+I.15.1,circles,pointer,τοῖς προγεγραμμένοις κύκλοις,delegated step: area of the mean circle (38½) taken from the circles; CM only,
+I.13.1,I.12.1,another way,Ἄλλως ὁ αὐτὸς κῶνος ὀξυγώνιος,"""the same"" acute cone, but with new data (diameter 6, axis 12; I.12 has 7 and 30): same kind of object, another method (via the cylinder, I.13.2)",
+I.21.3,I.21.1,correction,τοῦ αὐτοῦ Πατρικίου διόρθωσις· οἱ γὰρ ἀρχαῖοι τὰς δύο διαμέτρους οὐκ ἔμιξαν,Patricius corrects the averaging of the two diameters,
+I.55.1,I.2.1,pointer,κατὰ τὴν προγεγραμμένην μέθοδον [τῆς σφαίρας],"target inferred from the steps (square × d × 11 ÷ 21, as in I.2.1); could be I.1.2 or I.3",
+I.56.1,I.2.1,pointer,κατὰ τὴν μέθοδον τῆς σφαίρας,same steps as I.2.1 with ÷42 for ÷21; target inferred,
+I.57.1,I.56.1,pointer,τὴν προγεγραμμένην μέθοδον τῆς μετρήσεως τοῦ στερεοῦ τοῦ ἡμισφαιρίου,hemisphere method,
+I.60.1,I.59.1,pointer,κατὰ τὴν αὐτὴν μέθοδον τοῦ ὁλομάζου τῆς κόγχης,I.59 (not in sample): the conch as a quarter-sphere,
+I.60.1,I.59.1,carried result,ἀπὸ τῶν προγεγραμμένων τνθ γ΄ ποδῶν τοῦ ὁλομάζου,the whole mass (359⅓) carried over from I.59,
+I.59.1,I.56.1,pointer,κατὰ τὴν μέθοδον τοῦ ἡμισφαιρίου,I.59 is not in the sample; included to show the chain hemisphere → conch,

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this coding data or these scripts, please cite them as below."
+title: "Modular Texts: coding data and scripts (snapshot of November 7, 2026)"
+authors:
+  - family-names: Roby
+    given-names: Courtney
+    affiliation: Cornell University
+date-released: 2026-11-25
+license: CC-BY-4.0
+repository-code: "https://github.com/modular-texts/modular-texts-demo"

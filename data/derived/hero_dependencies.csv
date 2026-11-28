@@ -1,0 +1,44 @@
+﻿source,target,kind,type,words,note
+I.4,I.1,implicit,circle area (d² × 11 ÷ 14),,previous use of the same routine
+I.13,I.4,implicit,circle area (d² × 11 ÷ 14),,previous use of the same routine
+I.65,I.13,implicit,circle area (d² × 11 ÷ 14),,previous use of the same routine
+II.6,I.65,implicit,circle area (d² × 11 ÷ 14),,previous use of the same routine
+II.7,II.6,implicit,circle area (d² × 11 ÷ 14),,previous use of the same routine
+II.22,II.7,implicit,circle area (d² × 11 ÷ 14),,previous use of the same routine
+I.2,I.1,implicit,sphere rule (× 11 ÷ 21),,previous use of the same routine
+I.55,I.2,implicit,sphere rule (× 11 ÷ 21),,previous use of the same routine
+I.65,I.55,implicit,sphere rule (× 11 ÷ 21),,previous use of the same routine
+II.23,I.65,implicit,sphere rule (× 11 ÷ 21),,previous use of the same routine
+I.57,I.56,implicit,"hemisphere ÷ 42, quarter ÷ 84",,previous use of the same routine
+I.60,I.57,implicit,"hemisphere ÷ 42, quarter ÷ 84",,previous use of the same routine
+I.21,I.15,implicit,"mean of two (add, halve)",,previous use of the same routine
+I.25,I.21,implicit,"mean of two (add, halve)",,previous use of the same routine
+I.42,I.25,implicit,"mean of two (add, halve)",,previous use of the same routine
+II.7,I.42,implicit,"mean of two (add, halve)",,previous use of the same routine
+II.11,II.7,implicit,"mean of two (add, halve)",,previous use of the same routine
+II.17,II.11,implicit,"mean of two (add, halve)",,previous use of the same routine
+II.22,II.17,implicit,"mean of two (add, halve)",,previous use of the same routine
+I.63,I.30,implicit,square root (right triangle),,previous use of the same routine
+II.60,I.63,implicit,square root (right triangle),,previous use of the same routine
+I.13,I.12,implicit,"one third (cone, pyramid)",,previous use of the same routine
+I.30,I.13,implicit,"one third (cone, pyramid)",,previous use of the same routine
+II.60,I.30,implicit,"one third (cone, pyramid)",,previous use of the same routine
+II.15,II.14,implicit,method of parts,,previous use of the same routine
+II.16,II.15,implicit,method of parts,,previous use of the same routine
+II.18,II.16,implicit,method of parts,,previous use of the same routine
+I.2,circles,explicit,pointer,ἀπὸ τοῦ ὑποκειμένου ὑποδείγματος τῶν κύκλων,table or diagram of circles; not in the Stereometrica
+I.12,circles,explicit,pointer,ὥσπερ (καὶ) ἐπὶ τῶν κύκλων,delegated step: the base area (38½) is taken from the circles; both versions
+I.15,circles,explicit,pointer,τοῖς προγεγραμμένοις κύκλοις,delegated step: area of the mean circle (38½) taken from the circles; CM only
+I.13,I.12,explicit,another way,Ἄλλως ὁ αὐτὸς κῶνος ὀξυγώνιος,"""the same"" acute cone, but with new data (diameter 6, axis 12; I.12 has 7 and 30): same kind of object, another method (via the cylinder, I.13.2)"
+I.21,I.21,explicit,correction,τοῦ αὐτοῦ Πατρικίου διόρθωσις· οἱ γὰρ ἀρχαῖοι τὰς δύο διαμέτρους οὐκ ἔμιξαν,Patricius corrects the averaging of the two diameters
+I.55,I.2,explicit,pointer,κατὰ τὴν προγεγραμμένην μέθοδον [τῆς σφαίρας],"target inferred from the steps (square × d × 11 ÷ 21, as in I.2.1); could be I.1.2 or I.3"
+I.56,I.2,explicit,pointer,κατὰ τὴν μέθοδον τῆς σφαίρας,same steps as I.2.1 with ÷42 for ÷21; target inferred
+I.57,I.56,explicit,pointer,τὴν προγεγραμμένην μέθοδον τῆς μετρήσεως τοῦ στερεοῦ τοῦ ἡμισφαιρίου,hemisphere method
+I.60,I.59,explicit,pointer,κατὰ τὴν αὐτὴν μέθοδον τοῦ ὁλομάζου τῆς κόγχης,I.59 (not in sample): the conch as a quarter-sphere
+I.60,I.59,explicit,carried result,ἀπὸ τῶν προγεγραμμένων τνθ γ΄ ποδῶν τοῦ ὁλομάζου,the whole mass (359⅓) carried over from I.59
+I.59,I.56,explicit,pointer,κατὰ τὴν μέθοδον τοῦ ἡμισφαιρίου,I.59 is not in the sample; included to show the chain hemisphere → conch
+I.1,Archimedes,authority,appeal,Ἀρχιμήδης ἐν τοῖς Περὶ σφαίρας καὶ κυλίνδρου δείκνυσιν,
+I.13,Euclid,authority,appeal,δέδεικται γὰρ ἐν τῇ στοιχειώσει Εὐκλείδου,
+I.21,Patricius,authority,appeal,τοῦ αὐτοῦ Πατρικίου,
+I.4,Archimedes,authority,appeal,δείκνυσι γὰρ Ἀρχιμήδης,
+II.60,Euclid,authority,appeal,τοῦτο ἀποδείκνυσιν Εὐκλείδης ἐν τῷ ιβ΄,
